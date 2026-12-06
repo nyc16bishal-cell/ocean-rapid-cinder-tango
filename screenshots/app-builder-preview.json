@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Nine — market desk",
+      "hasCanvas": false,
+      "bodyTextLen": 305,
+      "bodyTextHash": "c406d3fe8080abf968e5051004bc4782c0664cddff13db0021fad21b0c1442ce",
+      "bodyTextPrefix": "NINE DESK Eight scores. One verdict. Type a ticker. The same sco",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Nine — market desk",
+      "hasCanvas": false,
+      "bodyTextLen": 305,
+      "bodyTextHash": "c406d3fe8080abf968e5051004bc4782c0664cddff13db0021fad21b0c1442ce",
+      "bodyTextPrefix": "NINE DESK Eight scores. One verdict. Type a ticker. The same sco",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
