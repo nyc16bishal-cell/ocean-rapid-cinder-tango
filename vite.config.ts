@@ -181,3 +181,7 @@ export default defineConfig(({ command, isPreview }) => ({
     viteReact(),
   ],
 }));
+export default defineConfig({
+  base: '/ocean-rapid-cinder-tango/',
+  // ...rest of your config
+})
